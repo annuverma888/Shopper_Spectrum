@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+.shopper/
+online_retail.csv
+rfm_segments.csv
