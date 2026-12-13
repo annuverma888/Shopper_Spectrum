@@ -3,9 +3,10 @@
 
 RFM-based customer segmentation (KMeans) and an item-based collaborative-filtering product recommender, deployed as a Streamlit web app.
 
-🔗 **Live app:** _add your Streamlit link here_ (e.g. `https://shopper-spectrum.streamlit.app`)
 
----
+### 👉 [🚀 Click Here to Open the Live App](https://shopper---spectrum.streamlit.app/)
+
+
 
 ## 📌 Problem Statement
 E-commerce businesses generate huge amounts of transaction data. This project analyses an online-retail dataset to
