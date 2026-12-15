@@ -183,5 +183,5 @@ Hybrid recommender (content + collaborative), time-aware RFM, customer lifetime 
 
 ---
 
-## 📂 Dataset
+##  Dataset
 Online Retail transactions (Dec 2022 to Dec 2023): InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, Country. The raw CSV is not included in this repository because of its size.
